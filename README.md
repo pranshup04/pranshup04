@@ -59,7 +59,7 @@ struct Pranshu {
 > Production fixes, test-infrastructure hardening, and approved improvements across high-impact open-source codebases.
 
 <!-- OSS:START -->
-<p><b>5 Merged PRs</b> (openlibrary: 4, pecan: 1) · <b>4 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
+<p><b>6 Merged PRs</b> (openlibrary: 4, pecan: 2) · <b>3 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
 
 <table>
   <tr>
@@ -88,18 +88,18 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(255★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
+    <td><a href="https://github.com/PecanProject/pecan/pull/4277"><b>#4277</b></a> · Fixed DT::datatable(escape = FALSE) argument placement to restore bold meteorology headers</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4262"><b>#4262</b></a> · Relocated workflow.R from web/ to scripts/ across CI, Dockerfiles, tests, and docs</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(761★)</sub></td>
     <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
-    <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(255★)</sub></td>
-    <td><a href="https://github.com/PecanProject/pecan/pull/4277"><b>#4277</b></a> · Fixed DT::datatable(escape = FALSE) argument placement to restore bold meteorology headers</td>
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
   <tr>
