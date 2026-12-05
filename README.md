@@ -59,13 +59,18 @@ struct Pranshu {
 > Production fixes, test-infrastructure hardening, and approved improvements across high-impact open-source codebases.
 
 <!-- OSS:START -->
-<p><b>6 Merged PRs</b> (openlibrary: 4, pecan: 2) · <b>3 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
+<p><b>7 Merged PRs</b> (openlibrary: 5, pecan: 2) · <b>2 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
 
 <table>
   <tr>
     <th align="left">Repository</th>
     <th align="left">Pull Request &amp; Engineering Impact</th>
     <th align="center">Status</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><a href="https://github.com/internetarchive/openlibrary/pull/14839"><b>#14839</b></a> · Expanded missing-cover placeholder &amp; aligned RTL/LTR search result layout</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
@@ -101,11 +106,6 @@ struct Pranshu {
     <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(761★)</sub></td>
     <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
-    <td><a href="https://github.com/internetarchive/openlibrary/pull/14839"><b>#14839</b></a> · Expanded missing-cover placeholder &amp; aligned RTL/LTR search result layout</td>
-    <td align="center"><img src="https://img.shields.io/badge/ci--approved-2da44e?style=flat-square&logo=git-pull-request&logoColor=white" alt="ci-approved" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
