@@ -59,7 +59,7 @@ struct Pranshu {
 > Production fixes, test-infrastructure hardening, and approved improvements across high-impact open-source codebases.
 
 <!-- OSS:START -->
-<p><b>7 Merged PRs</b> (openlibrary: 5, pecan: 2) · <b>2 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
+<p><b>7 Merged PRs</b> (openlibrary: 5, pecan: 2) · <b>3 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
 
 <table>
   <tr>
@@ -111,6 +111,11 @@ struct Pranshu {
     <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14596"><b>#14596</b></a> · Replaced sequential Archive.org metadata lookups with bounded async concurrency in /api/volumes</td>
     <td align="center"><img src="https://img.shields.io/badge/ci--approved-2da44e?style=flat-square&logo=git-pull-request&logoColor=white" alt="ci-approved" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
+    <td><a href="https://github.com/PecanProject/pecan/pull/4328"><b>#4328</b></a> · Fix pda.create.btprior() support for exponential priors</td>
+    <td align="center"><img src="https://img.shields.io/badge/in%20review-0969da?style=flat-square&logo=git-pull-request&logoColor=white" alt="in review" /></td>
   </tr>
 </table>
 <!-- OSS:END -->
