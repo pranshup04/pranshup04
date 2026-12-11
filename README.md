@@ -93,17 +93,17 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(257★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4277"><b>#4277</b></a> · Fixed DT::datatable(escape = FALSE) argument placement to restore bold meteorology headers</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(257★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4262"><b>#4262</b></a> · Relocated workflow.R from web/ to scripts/ across CI, Dockerfiles, tests, and docs</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(761★)</sub></td>
+    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(760★)</sub></td>
     <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
@@ -125,7 +125,7 @@ struct Pranshu {
 <table>
   <tr><th align="left">Repository</th><th align="left">Pull Request</th><th align="center">Status</th></tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(256★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(257★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4328"><b>#4328</b></a> · Fix pda.create.btprior() support for exponential priors</td>
     <td align="center"><img src="https://img.shields.io/badge/in%20review-0969da?style=flat-square&logo=git-pull-request&logoColor=white" alt="in review" /></td>
   </tr>
