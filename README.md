@@ -103,14 +103,14 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(764★)</sub></td>
-    <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><a href="https://github.com/internetarchive/openlibrary/pull/14951"><b>#14951</b></a> · Preserve HTTP errors in ground-truth availability checks</td>
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
-    <td><a href="https://github.com/internetarchive/openlibrary/pull/14951"><b>#14951</b></a> · Preserve HTTP errors in ground-truth availability checks</td>
-    <td align="center"><img src="https://img.shields.io/badge/ci--approved-2da44e?style=flat-square&logo=git-pull-request&logoColor=white" alt="ci-approved" /></td>
+    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(764★)</sub></td>
+    <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
+    <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
