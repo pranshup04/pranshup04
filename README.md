@@ -59,13 +59,18 @@ struct Pranshu {
 > Production fixes, test-infrastructure hardening, and approved improvements across high-impact open-source codebases.
 
 <!-- OSS:START -->
-<p><b>7 Merged PRs</b> (openlibrary: 5, pecan: 2) · <b>4 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
+<p><b>8 Merged PRs</b> (openlibrary: 6, pecan: 2) · <b>2 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
 
 <table>
   <tr>
     <th align="left">Repository</th>
     <th align="left">Pull Request &amp; Engineering Impact</th>
     <th align="center">Status</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><a href="https://github.com/internetarchive/openlibrary/pull/14951"><b>#14951</b></a> · Preserve HTTP errors in ground-truth availability checks</td>
+    <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
@@ -93,19 +98,14 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(258★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(259★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4277"><b>#4277</b></a> · Fixed DT::datatable(escape = FALSE) argument placement to restore bold meteorology headers</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(258★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(259★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4262"><b>#4262</b></a> · Relocated workflow.R from web/ to scripts/ across CI, Dockerfiles, tests, and docs</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
-    <td><a href="https://github.com/internetarchive/openlibrary/pull/14951"><b>#14951</b></a> · Preserve HTTP errors in ground-truth availability checks</td>
-    <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
   <tr>
     <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(764★)</sub></td>
@@ -113,25 +113,11 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
-    <td><a href="https://github.com/internetarchive/openlibrary/pull/14596"><b>#14596</b></a> · Replaced sequential Archive.org metadata lookups with bounded async concurrency in /api/volumes</td>
-    <td align="center"><img src="https://img.shields.io/badge/ci--approved-2da44e?style=flat-square&logo=git-pull-request&logoColor=white" alt="ci-approved" /></td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More external pull requests (1)</b></summary>
-
-<table>
-  <tr><th align="left">Repository</th><th align="left">Pull Request</th><th align="center">Status</th></tr>
-  <tr>
-    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(258★)</sub></td>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(259★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4328"><b>#4328</b></a> · Fix pda.create.btprior() support for exponential priors</td>
     <td align="center"><img src="https://img.shields.io/badge/in%20review-0969da?style=flat-square&logo=git-pull-request&logoColor=white" alt="in review" /></td>
   </tr>
 </table>
-
-</details>
 <!-- OSS:END -->
 
 ---
