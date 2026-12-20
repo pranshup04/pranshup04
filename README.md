@@ -59,7 +59,7 @@ struct Pranshu {
 > Production fixes, test-infrastructure hardening, and approved improvements across high-impact open-source codebases.
 
 <!-- OSS:START -->
-<p><b>8 Merged PRs</b> (openlibrary: 6, pecan: 2) · <b>2 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
+<p><b>8 Merged PRs</b> (openlibrary: 6, pecan: 2) · <b>3 Open &amp; Approved/In-Review PRs</b> across <b>3</b> open-source organizations · <sub>auto-synced daily</sub></p>
 
 <table>
   <tr>
@@ -114,10 +114,24 @@ struct Pranshu {
   </tr>
   <tr>
     <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(259★)</sub></td>
+    <td><a href="https://github.com/PecanProject/pecan/pull/4364"><b>#4364</b></a> · Relocate sshtunnel.sh from web/ to PEcAn.remote</td>
+    <td align="center"><img src="https://img.shields.io/badge/in%20review-0969da?style=flat-square&logo=git-pull-request&logoColor=white" alt="in review" /></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More external pull requests (1)</b></summary>
+
+<table>
+  <tr><th align="left">Repository</th><th align="left">Pull Request</th><th align="center">Status</th></tr>
+  <tr>
+    <td><img src="https://github.com/PecanProject.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/PecanProject/pecan"><b>PecanProject/pecan</b></a> <sub>(259★)</sub></td>
     <td><a href="https://github.com/PecanProject/pecan/pull/4328"><b>#4328</b></a> · Fix pda.create.btprior() support for exponential priors</td>
     <td align="center"><img src="https://img.shields.io/badge/in%20review-0969da?style=flat-square&logo=git-pull-request&logoColor=white" alt="in review" /></td>
   </tr>
 </table>
+
+</details>
 <!-- OSS:END -->
 
 ---
