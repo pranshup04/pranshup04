@@ -113,7 +113,7 @@ struct Pranshu {
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(765★)</sub></td>
+    <td><img src="https://github.com/json-schema-org.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite"><b>json-schema-org/JSON-Schema-Test-Suite</b></a> <sub>(764★)</sub></td>
     <td><a href="https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1272"><b>#1272</b></a> · Updated contributor validation test instructions and legacy compatibility guide</td>
     <td align="center"><img src="https://img.shields.io/badge/approved-1a7f37?style=flat-square&logo=github&logoColor=white" alt="approved" /></td>
   </tr>
