@@ -68,37 +68,37 @@ struct Pranshu {
     <th align="center">Status</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/15337"><b>#15337</b></a> · Add HTTP timeouts and request error handling to IA xauth and s3auth</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14951"><b>#14951</b></a> · Preserve HTTP errors in ground-truth availability checks</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14839"><b>#14839</b></a> · Expanded missing-cover placeholder &amp; aligned RTL/LTR search result layout</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14581"><b>#14581</b></a> · Closed async PostgreSQL pool in fixture teardown to prevent pytest-asyncio runner hangs</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14560"><b>#14560</b></a> · Removed dead /search/languages endpoint referencing a missing template (HTTP 500 fix)</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14500"><b>#14500</b></a> · Normalized prefixed/zero-padded OCLC numbers in imports to prevent duplicate editions</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7k★)</sub></td>
+    <td><img src="https://github.com/internetarchive.png?size=40" width="18" height="18" align="absmiddle" /> <a href="https://github.com/internetarchive/openlibrary"><b>internetarchive/openlibrary</b></a> <sub>(7.1k★)</sub></td>
     <td><a href="https://github.com/internetarchive/openlibrary/pull/14314"><b>#14314</b></a> · Converted 140 verified Obsidian wikilinks to relative Markdown links across 27 docs</td>
     <td align="center"><img src="https://img.shields.io/badge/merged-8250df?style=flat-square&logo=git-merge&logoColor=white" alt="merged" /></td>
   </tr>
